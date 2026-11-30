@@ -28,6 +28,7 @@ func main() {
 	fmt.Println("also num:", co.base.num)
 
 	fmt.Println("describe:", co.describe())
+
 	type describer interface {
 		describe() string
 	}
